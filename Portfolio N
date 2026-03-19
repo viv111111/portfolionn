@@ -1,0 +1,236 @@
+export default function VivaanPortfolio() {
+  const highlights = [
+    { label: "Primary Interest", value: "Engineering, Robotics & Aerospace" },
+    { label: "Athletics", value: "State & National-Level Table Tennis" },
+    { label: "Theme", value: "Builder • Competitor • Mentor" },
+  ];
+
+  const projects = [
+    {
+      title: "Rescue Drone",
+      subtitle: "Emergency response concept",
+      description:
+        "A drone-based engineering project focused on faster emergency response. The concept is to reach accident locations quickly, assess the scene, and support communication of location and situation details.",
+      bullets: [
+        "Built around public-safety and rapid-response thinking",
+        "Connects my interest in drones, aerospace, and engineering design",
+        "Planned future expansion into documentation, testing, and real-world prototyping",
+      ],
+      tags: ["Drones", "Aerospace", "Engineering Design"],
+    },
+    {
+      title: "N'Tidy Shark",
+      subtitle: "Innovation challenge project",
+      description:
+        "A practical problem-solving project developed through innovation-focused work. It reflects my interest in creating useful systems rather than only theoretical ideas.",
+      bullets: [
+        "Built with a focus on usability and real-world relevance",
+        "Showcases design thinking and structured problem solving",
+        "Presented as part of my broader robotics and innovation journey",
+      ],
+      tags: ["Innovation", "Prototype", "Problem Solving"],
+    },
+    {
+      title: "Online Job Search",
+      subtitle: "Web-based platform idea",
+      description:
+        "A software-oriented project that helped me explore platform logic, user flow, and the role of technology in improving access to opportunities.",
+      bullets: [
+        "Introduced me to product thinking and user-focused design",
+        "Strengthened my interest in technology beyond competitions",
+        "Represents my overlap between coding and practical applications",
+      ],
+      tags: ["Software", "Web", "User Design"],
+    },
+  ];
+
+  const achievementSections = [
+    {
+      title: "Engineering & Innovation",
+      items: [
+        "Presented at an international conference for SOTF",
+        "Represented at Codeavour International 2024",
+        "WRO Regionals 2023 – Bronze Badge",
+        "WRO Regionals 2023 – Distinction in National Entrance Exam",
+        "WRO Regionals 2024 – Participation",
+        "Great Innovation Challenge T-Works 2024 – Super Star Award",
+        "Great Innovation Challenge T-Works 2024 – Certificate of Completion",
+        "CHIREC Makers Innovators Club – Certificate of Completion",
+      ],
+    },
+    {
+      title: "Table Tennis",
+      items: [
+        "CBSE State Cluster 2023 Team Event Boys U14 – Silver Medal",
+        "CBSE State Cluster 2025 Individual Boys U17 – Bronze Medal",
+        "CBSE Nationals 2023 – Participation",
+        "CBSE Nationals 2025 – Participation",
+        "Meridian Interschool UDAAN Tournament 2025 Team – Silver Medal",
+        "Meridian Impulse Tournament 2025 Team – Bronze Medal",
+        "SFA Interschool Games Table Tennis 2023 U15 – Bronze Medal",
+        "CHIREC Interhouse Table Tennis Competition 2024 – Gold Medal",
+        "Ramky Towers Table Tennis Tournament – Gold Medal",
+      ],
+    },
+    {
+      title: "Leadership, MUN & Enrichment",
+      items: [
+        "CHIREC JMUN 2024 – High Commendation at Lok Sabha",
+        "CHIREC MUN 2025 – Organising Committee",
+        "JMUN 2024 – Participation",
+        "Leadership Camp New Horizon 2023 – Certificate of Completion",
+        "Genwise Gifted India Program – Attended summer programs in 2023 and 2024",
+        "Aeromodelling Course at Manipal University – 2024",
+      ],
+    },
+    {
+      title: "Academics, Music & Beyond",
+      items: [
+        "ASSET Talent Search – Gold Scholar, Distinguished Performance, Academic Excellence",
+        "Trinity GESE Grade 4 – Distinction",
+        "Trinity Rock & Pop Guitar Grade 1 – Merit",
+        "Trinity Rock & Pop Guitar Grade 3",
+        "GlobalArt National Competition 2018 – 3rd Runner Up",
+        "Run for India at ALP 2025 – Gold Medal",
+      ],
+    },
+  ];
+
+  const upcoming = [
+    "Expand the Rescue Drone into a more documented, testable engineering project",
+    "Build a stronger engineering portfolio around aerospace and robotics",
+    "Conduct small-group coaching and mentoring initiatives",
+    "Develop community-facing STEM or sports workshops with measurable impact",
+  ];
+
+  return (
+    <div className="min-h-screen bg-slate-50 text-slate-900">
+      <section className="relative overflow-hidden bg-gradient-to-br from-slate-950 via-slate-900 to-slate-800 text-white">
+        <div className="mx-auto max-w-6xl px-6 py-20 md:px-10 md:py-24">
+          <div className="grid items-center gap-10 lg:grid-cols-[1.3fr_0.9fr]">
+            <div>
+              <div className="mb-4 inline-flex rounded-full border border-white/20 bg-white/10 px-4 py-1 text-sm font-medium backdrop-blur">
+                Grade 10 • Engineering Applicant Portfolio
+              </div>
+              <h1 className="text-5xl font-bold tracking-tight md:text-6xl">Vivaan Bains</h1>
+              <p className="mt-5 max-w-2xl text-lg leading-8 text-slate-200">
+                I am a student passionate about engineering, robotics, aerospace, and building practical solutions with real-world relevance. My journey combines technical curiosity, competition, leadership, and a strong commitment to growth.
+              </p>
+              <div className="mt-8 flex flex-wrap gap-3">
+                <a href="#projects" className="rounded-2xl bg-white px-5 py-3 text-sm font-semibold text-slate-900 transition hover:scale-[1.02]">
+                  Explore Projects
+                </a>
+                <a href="#achievements" className="rounded-2xl border border-white/20 bg-white/10 px-5 py-3 text-sm font-semibold text-white transition hover:bg-white/15">
+                  View Achievements
+                </a>
+              </div>
+            </div>
+
+            <div className="grid gap-4">
+              {highlights.map((item) => (
+                <div key={item.label} className="rounded-[2rem] border border-white/10 bg-white/10 p-6 shadow-2xl backdrop-blur-sm">
+                  <p className="text-sm text-slate-300">{item.label}</p>
+                  <p className="mt-2 text-xl font-semibold">{item.value}</p>
+                </div>
+              ))}
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="projects" className="mx-auto max-w-6xl px-6 py-16 md:px-10">
+        <div className="mb-10 max-w-3xl">
+          <p className="text-sm font-semibold uppercase tracking-[0.2em] text-blue-700">Projects</p>
+          <h2 className="mt-2 text-3xl font-bold tracking-tight md:text-4xl">Technical ideas and problem-solving work</h2>
+          <p className="mt-3 text-slate-600">
+            These projects represent the direction of my engineering interests: practical systems, technology with purpose, and solutions shaped by curiosity and experimentation.
+          </p>
+        </div>
+        <div className="grid gap-6 lg:grid-cols-3">
+          {projects.map((project) => (
+            <div key={project.title} className="rounded-[2rem] border border-slate-200 bg-white p-6 shadow-sm transition hover:-translate-y-1 hover:shadow-xl">
+              <p className="text-sm font-medium uppercase tracking-[0.15em] text-blue-700">{project.subtitle}</p>
+              <h3 className="mt-2 text-2xl font-semibold">{project.title}</h3>
+              <p className="mt-4 text-sm leading-7 text-slate-600">{project.description}</p>
+              <ul className="mt-5 space-y-2 text-sm text-slate-700">
+                {project.bullets.map((bullet) => (
+                  <li key={bullet} className="flex gap-2"><span>•</span><span>{bullet}</span></li>
+                ))}
+              </ul>
+              <div className="mt-5 flex flex-wrap gap-2">
+                {project.tags.map((tag) => (
+                  <span key={tag} className="rounded-full bg-slate-100 px-3 py-1 text-xs font-medium text-slate-700">
+                    {tag}
+                  </span>
+                ))}
+              </div>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      <section id="achievements" className="border-y border-slate-200 bg-white">
+        <div className="mx-auto max-w-6xl px-6 py-16 md:px-10">
+          <div className="mb-10 max-w-3xl">
+            <p className="text-sm font-semibold uppercase tracking-[0.2em] text-blue-700">Achievements</p>
+            <h2 className="mt-2 text-3xl font-bold tracking-tight md:text-4xl">A profile built across engineering, sport, and leadership</h2>
+            <p className="mt-3 text-slate-600">
+              My work reflects both breadth and commitment: technical competitions, high-level sport, leadership roles, and sustained extracurricular development.
+            </p>
+          </div>
+
+          <div className="grid gap-6 md:grid-cols-2">
+            {achievementSections.map((section) => (
+              <div key={section.title} className="rounded-[2rem] bg-slate-50 p-6">
+                <h3 className="text-xl font-semibold">{section.title}</h3>
+                <ul className="mt-4 space-y-3 text-sm leading-6 text-slate-600">
+                  {section.items.map((item) => (
+                    <li key={item}>• {item}</li>
+                  ))}
+                </ul>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="mx-auto max-w-6xl px-6 py-16 md:px-10">
+        <div className="grid gap-6 lg:grid-cols-[1.1fr_0.9fr]">
+          <div className="rounded-[2rem] border border-slate-200 bg-white p-8 shadow-sm">
+            <p className="text-sm font-semibold uppercase tracking-[0.2em] text-blue-700">About Me</p>
+            <h2 className="mt-2 text-3xl font-bold tracking-tight">Competition, discipline, and building things that matter</h2>
+            <p className="mt-5 leading-8 text-slate-600">
+              Alongside my technical interests, table tennis has played a major role in shaping my mindset. Competing at the state and national levels has taught me consistency, resilience, and the value of focused practice. I bring that same approach to engineering, where I enjoy turning ideas into structured, meaningful projects.
+            </p>
+            <p className="mt-4 leading-8 text-slate-600">
+              I am especially interested in aerospace, robotics, and systems that can create practical impact. Going forward, I want to deepen my work through stronger prototypes, clearer documentation, and projects that connect technical curiosity with service and mentorship.
+            </p>
+          </div>
+
+          <div className="rounded-[2rem] bg-slate-900 p-8 text-white shadow-xl">
+            <p className="text-sm font-semibold uppercase tracking-[0.2em] text-slate-300">What I’m Building Next</p>
+            <h2 className="mt-2 text-3xl font-bold tracking-tight">Future direction</h2>
+            <ul className="mt-6 space-y-4 text-sm leading-7 text-slate-300">
+              {upcoming.map((item) => (
+                <li key={item} className="flex gap-3"><span className="mt-1 text-white">•</span><span>{item}</span></li>
+              ))}
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section className="mx-auto max-w-6xl px-6 pb-20 md:px-10">
+        <div className="rounded-[2rem] border border-slate-200 bg-white p-8 shadow-sm">
+          <p className="text-sm font-semibold uppercase tracking-[0.2em] text-blue-700">Contact</p>
+          <h2 className="mt-2 text-3xl font-bold tracking-tight">Get in touch</h2>
+          <p className="mt-4 max-w-2xl leading-8 text-slate-600">
+            This portfolio is a snapshot of my growth as a student interested in engineering, competition, and purposeful learning. I am continuing to build stronger projects, deepen my technical skills, and explore opportunities that align with aerospace and robotics.
+          </p>
+          <div className="mt-6 inline-flex rounded-2xl bg-slate-100 px-4 py-3 text-sm font-medium text-slate-700">
+            Add your email / resume link here
+          </div>
+        </div>
+      </section>
+    </div>
+  );
+}
